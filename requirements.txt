@@ -1,0 +1,14 @@
+## Cómo reproducir el análisis
+
+1. Descarga los archivos CSV de PROFECO de enero a marzo de 2026 desde
+   [AGREGA AQUÍ EL ENLACE] y colócalos en `data/2026/`.
+2. Instala las dependencias: `pip install -r requirements.txt`
+3. Desde la raíz del proyecto, ejecuta en orden:
+   ```
+   python scripts/mas_barato.py
+   python scripts/recuperar_productos.py
+   python scripts/indice_relativo.py
+   python scripts/graficas_v2.py
+   ```
+
+`data/2025/` contiene archivos que no se usan en este análisis.
