@@ -25,6 +25,7 @@ def barras(r, col, titulo, salida):
                       xaxis_title="% sobre (+) o bajo (-) la mediana del mercado",
                       height=max(400, 28 * len(r)), coloraxis_showscale=False)
     fig.write_html(P / salida)
+    fig.write_image(P / salida.replace(".html", ".png"), width=900, height=max(500, 28 * len(r)))
     fig.show()
 
 barras(ranking("cadena_comercial"), "cadena_comercial",
@@ -47,4 +48,5 @@ fig.update_layout(yaxis=dict(autorange="reversed", title=""),
                   xaxis_title="Cambio mediano (%)", coloraxis_showscale=False,
                   height=700)
 fig.write_html(P / "grafica_cambio_productos.html")
+fig.write_image(P / "grafica_cambio_productos.png", width=900, height=700)
 fig.show()

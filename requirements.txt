@@ -1,3 +1,11 @@
+narwhals==2.29.0
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.1
+plotly==7.1.0
+python-dateutil==4.0.0
+tzdata==2026.6
+
 ## Cómo reproducir el análisis
 
 1. Descarga los archivos CSV de PROFECO de enero a marzo de 2026 desde
