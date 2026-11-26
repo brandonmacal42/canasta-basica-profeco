@@ -1,0 +1,123 @@
+﻿cadena_comercial,periodo,vs_sin_marca,vs_con_marca,productos,tiendas
+Bodega Aurrera,2025-01,-2.5,-2.4,24,49
+Bodega Aurrera,2025-02,-1.0,-0.3,24,50
+Bodega Aurrera,2025-03,-2.5,-1.9,24,53
+Bodega Aurrera,2025-04,0.5,-0.4,24,50
+Bodega Aurrera,2025-05,2.3,2.4,24,51
+Bodega Aurrera,2025-06,-2.5,-2.0,24,51
+Bodega Aurrera,2025-07,-1.4,-0.7,24,51
+Bodega Aurrera,2025-08,1.1,1.6,24,32
+Bodega Aurrera,2026-01,-3.6,-2.5,24,50
+Bodega Aurrera,2026-02,-1.2,0.5,24,51
+Bodega Aurrera,2026-03,2.0,2.3,23,51
+Chedraui,2025-01,-4.1,-4.1,24,27
+Chedraui,2025-02,-4.3,-3.5,24,27
+Chedraui,2025-03,-5.1,-5.6,24,27
+Chedraui,2025-04,-3.1,-3.8,24,27
+Chedraui,2025-05,-4.6,-5.5,24,27
+Chedraui,2025-06,-5.6,-7.3,24,27
+Chedraui,2025-07,-1.8,-2.4,24,27
+Chedraui,2025-08,0.3,-1.3,24,12
+Chedraui,2026-01,-4.0,-4.6,24,27
+Chedraui,2026-02,-3.8,-4.7,24,25
+Chedraui,2026-03,-7.5,-7.7,24,24
+H.e.b.,2025-04,13.1,10.3,24,5
+H.e.b.,2025-05,11.8,7.2,24,5
+H.e.b.,2025-06,7.1,3.0,24,5
+H.e.b.,2025-07,6.2,3.8,24,5
+H.e.b.,2026-01,4.6,2.2,24,5
+H.e.b.,2026-02,7.7,5.0,24,6
+H.e.b.,2026-03,6.5,3.0,24,6
+Hipermercado Soriana,2025-01,2.0,0.4,24,47
+Hipermercado Soriana,2025-02,-0.6,-2.2,24,48
+Hipermercado Soriana,2025-03,0.1,-1.3,24,49
+Hipermercado Soriana,2025-04,2.1,0.6,24,50
+Hipermercado Soriana,2025-05,-0.2,-2.3,24,49
+Hipermercado Soriana,2025-06,-2.7,-4.0,24,49
+Hipermercado Soriana,2025-07,1.7,0.3,24,48
+Hipermercado Soriana,2025-08,0.1,-1.1,24,30
+Hipermercado Soriana,2026-01,-0.6,-0.7,24,49
+Hipermercado Soriana,2026-02,-0.9,-1.0,24,50
+Hipermercado Soriana,2026-03,-1.5,-1.6,24,50
+La Comer,2025-01,1.8,-0.1,22,8
+La Comer,2025-02,6.5,4.0,23,8
+La Comer,2025-03,3.1,1.8,23,8
+La Comer,2025-04,4.2,2.0,23,8
+La Comer,2025-05,1.9,-0.6,23,8
+La Comer,2025-06,3.6,0.3,23,8
+La Comer,2025-07,4.5,2.0,24,8
+La Comer,2025-08,8.6,7.0,23,6
+La Comer,2026-01,10.1,8.4,23,8
+La Comer,2026-02,7.3,5.2,22,8
+La Comer,2026-03,1.3,-0.5,22,8
+Ley,2025-01,-2.9,0.5,24,6
+Ley,2025-02,-2.3,2.1,24,8
+Ley,2025-03,-1.1,2.8,24,8
+Ley,2025-04,-0.4,3.5,24,8
+Ley,2025-05,-1.4,1.2,24,8
+Ley,2025-06,-8.7,-5.3,24,8
+Ley,2025-07,-8.9,-4.9,24,8
+Ley,2025-08,-4.6,-6.1,23,5
+Ley,2026-01,-9.5,-5.3,24,8
+Ley,2026-02,-9.0,-5.8,24,8
+Ley,2026-03,-4.7,-3.7,24,8
+Mega Soriana,2025-01,2.1,0.2,24,22
+Mega Soriana,2025-02,0.4,-1.4,24,22
+Mega Soriana,2025-03,0.2,-1.1,24,22
+Mega Soriana,2025-04,2.5,0.8,24,22
+Mega Soriana,2025-05,0.4,-1.7,24,23
+Mega Soriana,2025-06,-2.7,-3.8,24,23
+Mega Soriana,2025-07,0.5,-0.5,24,22
+Mega Soriana,2025-08,0.4,-0.6,24,14
+Mega Soriana,2026-01,-0.6,-0.6,24,23
+Mega Soriana,2026-02,-1.7,-1.7,24,23
+Mega Soriana,2026-03,-1.9,-1.9,24,23
+Mercado Soriana,2025-01,2.1,0.9,24,13
+Mercado Soriana,2025-02,-0.8,-2.5,24,13
+Mercado Soriana,2025-03,-0.4,-1.9,24,13
+Mercado Soriana,2025-04,-0.3,-1.6,24,13
+Mercado Soriana,2025-05,-2.2,-3.6,24,13
+Mercado Soriana,2025-06,-4.1,-5.3,24,13
+Mercado Soriana,2025-07,-3.0,-3.8,24,13
+Mercado Soriana,2025-08,0.2,-1.1,24,10
+Mercado Soriana,2026-01,-3.1,-3.8,24,13
+Mercado Soriana,2026-02,-3.5,-3.6,24,12
+Mercado Soriana,2026-03,-1.5,-2.1,24,11
+Soriana Super,2025-01,1.4,-0.0,24,7
+Soriana Super,2025-02,2.2,0.5,24,7
+Soriana Super,2025-03,1.1,-0.2,24,7
+Soriana Super,2025-04,2.4,1.6,24,7
+Soriana Super,2025-05,-0.1,-1.9,24,8
+Soriana Super,2025-06,-3.2,-4.1,24,8
+Soriana Super,2025-07,-0.0,-0.8,24,8
+Soriana Super,2026-01,-1.2,-1.8,24,7
+Soriana Super,2026-02,-0.5,-1.3,24,7
+Soriana Super,2026-03,0.3,-0.8,24,8
+Superissste,2025-02,-1.7,-2.5,20,10
+Superissste,2025-03,-0.8,-2.3,21,11
+Superissste,2025-07,-6.2,-6.8,21,10
+Superissste,2025-08,-6.9,-7.2,20,10
+Superissste,2026-01,-5.7,-5.3,21,12
+Superissste,2026-02,-9.0,-7.7,20,13
+Wal-mart,2025-01,1.6,1.9,24,57
+Wal-mart,2025-02,1.2,1.2,24,58
+Wal-mart,2025-03,0.7,1.0,24,59
+Wal-mart,2025-04,3.0,3.2,24,58
+Wal-mart,2025-05,7.3,7.7,24,59
+Wal-mart,2025-06,0.5,0.7,24,59
+Wal-mart,2025-07,2.7,3.2,24,59
+Wal-mart,2025-08,4.7,5.8,24,35
+Wal-mart,2026-01,0.5,1.6,24,58
+Wal-mart,2026-02,2.4,3.6,24,57
+Wal-mart,2026-03,4.4,5.6,24,56
+Wal-mart Express,2025-01,14.9,16.3,24,26
+Wal-mart Express,2025-02,12.1,12.5,24,26
+Wal-mart Express,2025-03,10.0,10.9,24,26
+Wal-mart Express,2025-04,13.3,13.6,24,26
+Wal-mart Express,2025-05,9.2,9.4,24,26
+Wal-mart Express,2025-06,7.3,8.5,24,26
+Wal-mart Express,2025-07,7.8,9.1,24,26
+Wal-mart Express,2025-08,5.8,6.7,24,22
+Wal-mart Express,2026-01,7.0,8.9,24,26
+Wal-mart Express,2026-02,8.1,10.2,24,26
+Wal-mart Express,2026-03,8.9,11.0,24,24

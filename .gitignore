@@ -8,3 +8,10 @@ data/2026/
 
 # Salidas de exploración
 data/processed/exploracion/
+
+data/interim/
+data/processed/canasta.csv
+
+venv/
+.venv/
+resultados/figuras/*.html

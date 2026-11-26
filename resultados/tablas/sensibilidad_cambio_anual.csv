@@ -1,0 +1,25 @@
+﻿canasta,sin_filtro,amplio_0.33-3,base_0.5-2,estrecho_0.7-1.5,rango,misma_direccion,veredicto
+Cebolla blanca,-30.1,-30.1,-30.1,-30.1,0.0,True,estable
+Frijol negro,-22.6,-22.6,-22.6,-29.4,6.8,True,"cambia de tamaño, no de signo"
+Jabón de tocador,-20.0,-20.0,-20.0,-20.0,0.0,True,estable
+Papa,-12.5,-12.5,-12.5,-16.1,3.6,True,"cambia de tamaño, no de signo"
+Azúcar,-11.8,-11.8,-11.9,-12.0,0.2,True,estable
+Plátano,-10.4,-10.4,-10.4,-10.4,0.0,True,estable
+Carne de cerdo,-6.2,-6.2,-6.6,-6.2,0.4,True,estable
+Aceite vegetal,-4.7,-4.7,-4.7,-4.7,0.0,True,estable
+Arroz,-4.0,-4.0,-4.0,0.0,4.0,False,SENSIBLE
+Huevo blanco,-3.2,-3.2,-3.2,-3.2,0.0,True,estable
+Atún,0.0,0.0,0.0,0.0,0.0,False,estable
+Tortilla de maíz,0.0,0.0,0.0,0.0,0.0,False,estable
+Pasta para sopa,0.0,0.0,0.0,0.0,0.0,False,estable
+Pollo entero,2.0,2.0,2.0,-2.1,4.1,False,SENSIBLE
+Papel higiénico,2.1,2.1,2.0,1.0,1.1,True,estable
+Pan de caja,3.9,3.9,3.9,3.9,0.0,True,estable
+Sardina en lata,4.5,4.5,4.5,4.5,0.0,True,estable
+Zanahoria,3.7,3.7,6.3,7.2,3.5,True,"cambia de tamaño, no de signo"
+Leche de vaca,12.5,12.5,12.5,12.5,0.0,True,estable
+Manzana,14.3,14.3,14.3,14.3,0.0,True,estable
+Jitomate saladet,27.6,23.8,16.7,25.6,10.9,True,"cambia de tamaño, no de signo"
+Limón,17.7,17.7,17.7,18.2,0.5,True,estable
+Carne de res,23.2,23.2,23.2,22.0,1.2,True,estable
+Chile jalapeño,28.6,27.5,30.7,31.3,3.8,True,"cambia de tamaño, no de signo"
